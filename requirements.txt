@@ -1,0 +1,9 @@
+# Versions recorded in the original pilot environment; full-run environments were not separately locked.
+numpy==2.3.3
+pandas==2.3.3
+scikit-learn==1.9.1
+torch==2.14.0
+xgboost==3.4.1
+scipy==1.18.1
+joblib==1.6.0
+duckdb==2.0.0

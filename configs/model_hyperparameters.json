@@ -1,0 +1,441 @@
+{
+  "Logistic_Regression": {
+    "model": "Logistic_Regression",
+    "implementation": "sklearn.linear_model.LogisticRegression",
+    "explicit_summary": "C=1; SAGA; max_iter=1000; tol=1e-4; effective L2",
+    "training_scope": "All 21,646,064 training records",
+    "preprocessing": "Saved training-only StandardScaler; float32 scaled arrays",
+    "class_balancing": "None",
+    "seed": "42 where stochastic",
+    "validation": "Same 5,411,516-row validation partition; fixed configuration, evaluation only",
+    "stopping": "Single fit with library convergence/size limits",
+    "verification": "Verified settings; historical version qualification",
+    "saved_configuration": {
+      "params": {
+        "C": 1,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 1000,
+        "n_jobs": 1,
+        "penalty": "deprecated",
+        "random_state": 42,
+        "solver": "saga",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "stage": "full",
+      "rows": {
+        "training": 21646064,
+        "validation": 5411516,
+        "test": 6764395
+      },
+      "note": "Logistic Regression uses float32-capable SAGA optimizer for the same L2 multinomial model. Forest uses one worker to limit memory. Other settings retain the pilot configuration."
+    }
+  },
+  "Decision_Tree": {
+    "model": "Decision_Tree",
+    "implementation": "sklearn.tree.DecisionTreeClassifier",
+    "explicit_summary": "depth=20; min leaf=5; Gini",
+    "training_scope": "All 21,646,064 training records",
+    "preprocessing": "Raw float32 features",
+    "class_balancing": "None",
+    "seed": "42 where stochastic",
+    "validation": "Same 5,411,516-row validation partition; fixed configuration, evaluation only",
+    "stopping": "Single fit with library convergence/size limits",
+    "verification": "Verified settings; historical version qualification",
+    "saved_configuration": {
+      "params": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 20,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 5,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      },
+      "stage": "full",
+      "rows": {
+        "training": 21646064,
+        "validation": 5411516,
+        "test": 6764395
+      },
+      "note": "Logistic Regression uses float32-capable SAGA optimizer for the same L2 multinomial model. Forest uses one worker to limit memory. Other settings retain the pilot configuration."
+    }
+  },
+  "Random_Forest": {
+    "model": "Random_Forest",
+    "implementation": "sklearn.ensemble.RandomForestClassifier with disk-stored trees",
+    "explicit_summary": "200 trees; unrestricted depth; min leaf=2; sqrt features; bootstrap",
+    "training_scope": "All 21,646,064 training records",
+    "preprocessing": "Raw float32 features",
+    "class_balancing": "None",
+    "seed": "42 where stochastic",
+    "validation": "Same 5,411,516-row validation partition; fixed configuration, evaluation only",
+    "stopping": "200 trees completed; one new tree in RAM at a time; deterministic seed stream from RandomState(42)",
+    "verification": "Verified settings; historical version qualification",
+    "saved_configuration": {
+      "params": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 2,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 200,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 1,
+        "warm_start": false
+      },
+      "stage": "full",
+      "rows": {
+        "training": 21646064,
+        "validation": 5411516,
+        "test": 6764395
+      },
+      "note": "Logistic Regression uses float32-capable SAGA optimizer for the same L2 multinomial model. Forest uses one worker to limit memory. Other settings retain the pilot configuration."
+    }
+  },
+  "AdaBoost": {
+    "model": "AdaBoost",
+    "implementation": "sklearn.ensemble.AdaBoostClassifier",
+    "explicit_summary": "100 estimators; learning_rate=0.5; default decision stumps",
+    "training_scope": "All 21,646,064 training records",
+    "preprocessing": "Raw float32 features",
+    "class_balancing": "None",
+    "seed": "42 where stochastic",
+    "validation": "Same 5,411,516-row validation partition; fixed configuration, evaluation only",
+    "stopping": "Single fit with library convergence/size limits",
+    "verification": "Verified settings; historical version qualification",
+    "saved_configuration": {
+      "params": {
+        "estimator": null,
+        "learning_rate": 0.5,
+        "n_estimators": 100,
+        "random_state": 42
+      },
+      "stage": "full",
+      "rows": {
+        "training": 21646064,
+        "validation": 5411516,
+        "test": 6764395
+      },
+      "note": "Logistic Regression uses float32-capable SAGA optimizer for the same L2 multinomial model. Forest uses one worker to limit memory. Other settings retain the pilot configuration."
+    }
+  },
+  "XGBoost": {
+    "model": "XGBoost",
+    "implementation": "xgboost.Booster via xgboost.train",
+    "explicit_summary": "8-class softprob; hist; depth=6; eta=0.05; max_bin=256; up to 300 rounds",
+    "training_scope": "All 21,646,064 training records",
+    "preprocessing": "Raw float32 features",
+    "class_balancing": "None",
+    "seed": "42 where stochastic",
+    "validation": "Minimum validation mlogloss; patience 20",
+    "stopping": "Up to 300 rounds; saved booster sliced to best iteration",
+    "verification": "Partially verified",
+    "saved_configuration": {
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 8,
+        "tree_method": "hist",
+        "max_depth": 6,
+        "eta": 0.05,
+        "max_bin": 256,
+        "nthread": 2,
+        "seed": 42,
+        "eval_metric": "mlogloss",
+        "device": "cpu"
+      },
+      "maximum_rounds": 300,
+      "early_stopping_rounds": 20,
+      "training_rows": 21646064,
+      "validation_rows": 5411516,
+      "test_rows": 6764395,
+      "stage": "full"
+    }
+  },
+  "Gaussian_Naive_Bayes": {
+    "model": "Gaussian_Naive_Bayes",
+    "implementation": "custom Gaussian in additional_models.py (NumPy/SciPy)",
+    "explicit_summary": "Custom Gaussian class moments; smoothing=1e-9 times maximum global variance",
+    "training_scope": "All 21,646,064 training records",
+    "preprocessing": "Saved training-only StandardScaler; float32 scaled arrays",
+    "class_balancing": "None",
+    "seed": "42 where stochastic",
+    "validation": "Same 5,411,516-row validation partition; fixed configuration, evaluation only",
+    "stopping": "Single fit with library convergence/size limits",
+    "verification": "Verified settings; historical version qualification",
+    "saved_configuration": {
+      "stage": "full",
+      "rows": {
+        "training": 21646064,
+        "validation": 5411516,
+        "test": 6764395
+      },
+      "scaling": "training-only StandardScaler",
+      "class_balancing": "none",
+      "seed": 42,
+      "model": "Gaussian_Naive_Bayes",
+      "implementation": "Gaussian NB uses full-training class moments and var_smoothing=1e-9; Ridge uses exact sufficient statistics, OVR -1/+1 targets and unpenalized intercept; SGD uses averaged log-loss SGD, alpha=1e-4, at most 20 full-data passes, validation-loss patience=3."
+    }
+  },
+  "SGD_Classifier": {
+    "model": "SGD_Classifier",
+    "implementation": "sklearn.linear_model.SGDClassifier",
+    "explicit_summary": "log_loss; L2; alpha=1e-4; averaged SGD; up to 20 passes",
+    "training_scope": "All 21,646,064 training records",
+    "preprocessing": "Saved training-only StandardScaler; float32 scaled arrays",
+    "class_balancing": "None",
+    "seed": "42 where stochastic",
+    "validation": "Minimum validation log loss with improvement >1e-5",
+    "stopping": "Maximum 20 full passes; patience 3",
+    "verification": "Verified settings; historical version qualification",
+    "saved_configuration": {
+      "stage": "full",
+      "rows": {
+        "training": 21646064,
+        "validation": 5411516,
+        "test": 6764395
+      },
+      "scaling": "training-only StandardScaler",
+      "class_balancing": "none",
+      "seed": 42,
+      "model": "SGD_Classifier",
+      "implementation": "Gaussian NB uses full-training class moments and var_smoothing=1e-9; Ridge uses exact sufficient statistics, OVR -1/+1 targets and unpenalized intercept; SGD uses averaged log-loss SGD, alpha=1e-4, at most 20 full-data passes, validation-loss patience=3."
+    }
+  },
+  "Ridge_Classifier": {
+    "model": "Ridge_Classifier",
+    "implementation": "custom Ridge in additional_models.py (NumPy)",
+    "explicit_summary": "Custom OVR ridge; alpha selected from 0.1,1,10; unpenalized intercept",
+    "training_scope": "All 21,646,064 training records",
+    "preprocessing": "Saved training-only StandardScaler; float32 scaled arrays",
+    "class_balancing": "None",
+    "seed": "42 where stochastic",
+    "validation": "Maximum validation macro-F1 over alpha 0.1,1,10",
+    "stopping": "Direct linear-system solution",
+    "verification": "Verified settings; historical version qualification",
+    "saved_configuration": {
+      "stage": "full",
+      "rows": {
+        "training": 21646064,
+        "validation": 5411516,
+        "test": 6764395
+      },
+      "scaling": "training-only StandardScaler",
+      "class_balancing": "none",
+      "seed": 42,
+      "model": "Ridge_Classifier",
+      "implementation": "Gaussian NB uses full-training class moments and var_smoothing=1e-9; Ridge uses exact sufficient statistics, OVR -1/+1 targets and unpenalized intercept; SGD uses averaged log-loss SGD, alpha=1e-4, at most 20 full-data passes, validation-loss patience=3."
+    }
+  },
+  "Linear_SVM_hinge": {
+    "model": "Linear_SVM_hinge",
+    "implementation": "sklearn.linear_model.SGDClassifier",
+    "explicit_summary": "hinge; L2; alpha=1e-4; averaged SGD; batches=8192; up to 20 passes",
+    "training_scope": "All 21,646,064 training records",
+    "preprocessing": "Saved training-only StandardScaler; float32 scaled arrays",
+    "class_balancing": "None",
+    "seed": "42 where stochastic",
+    "validation": "Strict maximum validation macro-F1",
+    "stopping": "Maximum 20 full passes; patience 3",
+    "verification": "Verified settings; historical version qualification",
+    "parameters": {
+      "loss": "hinge",
+      "penalty": "l2",
+      "alpha": 0.0001,
+      "average": true,
+      "random_state": 42,
+      "batch_size": 8192,
+      "max_passes": 20,
+      "patience": 3,
+      "selection": "validation_macro_f1"
+    }
+  },
+  "KNN": {
+    "model": "KNN",
+    "implementation": "sklearn.neighbors.KNeighborsClassifier",
+    "explicit_summary": "k=5; uniform; brute force; 10000 stratified references",
+    "training_scope": "10,000 proportionally stratified reference records without replacement",
+    "preprocessing": "Saved training-only StandardScaler; float32 scaled arrays",
+    "class_balancing": "None",
+    "seed": "42 where stochastic",
+    "validation": "Same 5,411,516-row validation partition; fixed configuration, evaluation only",
+    "stopping": "Single fit with library convergence/size limits",
+    "verification": "Verified settings; historical version qualification",
+    "parameters": {
+      "n_neighbors": 5,
+      "weights": "uniform",
+      "algorithm": "brute",
+      "n_jobs": 1,
+      "references": 10000,
+      "sampling_seed": 42,
+      "inherited_defaults": {
+        "metric": "minkowski",
+        "p": 2,
+        "leaf_size": 30
+      }
+    }
+  },
+  "Bagging": {
+    "model": "Bagging",
+    "implementation": "manual ensemble of sklearn.tree.DecisionTreeClassifier",
+    "explicit_summary": "30 trees; depth=16; min leaf=5; 250000 bootstrap draws/tree",
+    "training_scope": "30 independent 250,000-row bootstrap draws from the full training partition; replacement enabled",
+    "preprocessing": "Raw float32 features",
+    "class_balancing": "None",
+    "seed": "42 where stochastic",
+    "validation": "Same 5,411,516-row validation partition; fixed configuration, evaluation only",
+    "stopping": "Single fit with library convergence/size limits",
+    "verification": "Verified settings; historical version qualification",
+    "parameters": {
+      "trees": 30,
+      "draws_per_tree": 250000,
+      "replacement": true,
+      "max_depth": 16,
+      "min_samples_leaf": 5,
+      "sampling_seed": 42
+    }
+  },
+  "MLP": {
+    "model": "MLP",
+    "implementation": "custom torch.nn.Module MLP",
+    "explicit_summary": "39-128-64-8; ReLU; dropout=0.2 after first ReLU; Adam 0.001",
+    "training_scope": "All 21,646,064 training records",
+    "preprocessing": "Saved training-only StandardScaler; float32 scaled arrays",
+    "class_balancing": "None",
+    "seed": "42 where stochastic",
+    "validation": "Minimum full-validation cross entropy (improvement >1e-5)",
+    "stopping": "Maximum 30 epochs; patience 5",
+    "verification": "Partially verified",
+    "saved_configuration": {
+      "stage": "full",
+      "model": "MLP",
+      "architecture": "MLP(\n  (layers): Sequential(\n    (0): Linear(in_features=39, out_features=128, bias=True)\n    (1): ReLU()\n    (2): Dropout(p=0.2, inplace=False)\n    (3): Linear(in_features=128, out_features=64, bias=True)\n    (4): ReLU()\n    (5): Linear(in_features=64, out_features=8, bias=True)\n  )\n)",
+      "device": "cpu",
+      "seed": 42,
+      "maximum_epochs": 30,
+      "patience": 5,
+      "batch_size": 2048,
+      "learning_rate": 0.001,
+      "training_records": 21646064,
+      "validation_records": 5411516,
+      "training_curve": "online minibatch accuracy/loss; final reported training metrics use the restored checkpoint"
+    }
+  },
+  "1D-CNN": {
+    "model": "1D-CNN",
+    "implementation": "custom torch.nn.Module CNN",
+    "explicit_summary": "Conv1d 1-32-64, kernel=3; flatten 2496; dense 64-8; dropout=0.2",
+    "training_scope": "All 21,646,064 training records",
+    "preprocessing": "Saved training-only StandardScaler; float32 scaled arrays",
+    "class_balancing": "None",
+    "seed": "42 where stochastic",
+    "validation": "Minimum full-validation cross entropy (improvement >1e-5)",
+    "stopping": "Maximum 30 epochs; patience 5",
+    "verification": "Partially verified",
+    "saved_configuration": {
+      "stage": "full",
+      "model": "1D-CNN",
+      "architecture": "CNN(\n  (layers): Sequential(\n    (0): Conv1d(1, 32, kernel_size=(3,), stride=(1,), padding=(1,))\n    (1): ReLU()\n    (2): Conv1d(32, 64, kernel_size=(3,), stride=(1,), padding=(1,))\n    (3): ReLU()\n    (4): Flatten(start_dim=1, end_dim=-1)\n    (5): Linear(in_features=2496, out_features=64, bias=True)\n    (6): ReLU()\n    (7): Dropout(p=0.2, inplace=False)\n    (8): Linear(in_features=64, out_features=8, bias=True)\n  )\n)",
+      "device": "cpu",
+      "seed": 42,
+      "maximum_epochs": 30,
+      "patience": 5,
+      "batch_size": 2048,
+      "learning_rate": 0.001,
+      "training_records": 21646064,
+      "validation_records": 5411516,
+      "training_curve": "online minibatch accuracy/loss; final reported training metrics use the restored checkpoint"
+    }
+  },
+  "LSTM": {
+    "model": "LSTM",
+    "implementation": "torch.nn.LSTM + torch.nn.Linear",
+    "explicit_summary": "LSTM input=1 hidden=16 layers=1; head 16-8; Adam 0.001",
+    "training_scope": "All 21,646,064 training records",
+    "preprocessing": "Saved training-only StandardScaler; float32 scaled arrays",
+    "class_balancing": "None",
+    "seed": "42 where stochastic",
+    "validation": "Minimum full-validation cross entropy (strict improvement)",
+    "stopping": "Maximum 15 epochs; patience 3",
+    "verification": "Verified settings; historical version qualification",
+    "parameters": {
+      "input_size": 1,
+      "sequence_length": 39,
+      "hidden_size": 16,
+      "bidirectional": false,
+      "batch_first": true,
+      "output_size": 8,
+      "optimizer": "Adam",
+      "learning_rate": 0.001,
+      "batch_size": 512,
+      "max_epochs": 15,
+      "patience": 3,
+      "selection": "validation_cross_entropy",
+      "seed": 42,
+      "inherited_defaults": {
+        "num_layers": 1,
+        "dropout": 0,
+        "bias": true,
+        "proj_size": 0
+      },
+      "epochs_completed": 10,
+      "best_epoch": 7
+    }
+  },
+  "Bi_LSTM": {
+    "model": "Bi_LSTM",
+    "implementation": "torch.nn.LSTM + torch.nn.Linear",
+    "explicit_summary": "Bidirectional LSTM hidden=16/direction; head 32-8; Adam 0.001",
+    "training_scope": "All 21,646,064 training records",
+    "preprocessing": "Saved training-only StandardScaler; float32 scaled arrays",
+    "class_balancing": "None",
+    "seed": "42 where stochastic",
+    "validation": "Minimum full-validation cross entropy (strict improvement)",
+    "stopping": "Maximum 15 epochs; patience 3",
+    "verification": "Verified settings; historical version qualification",
+    "parameters": {
+      "input_size": 1,
+      "sequence_length": 39,
+      "hidden_size": 16,
+      "bidirectional": true,
+      "batch_first": true,
+      "output_size": 8,
+      "optimizer": "Adam",
+      "learning_rate": 0.001,
+      "batch_size": 512,
+      "max_epochs": 15,
+      "patience": 3,
+      "selection": "validation_cross_entropy",
+      "seed": 42,
+      "inherited_defaults": {
+        "num_layers": 1,
+        "dropout": 0,
+        "bias": true,
+        "proj_size": 0
+      },
+      "epochs_completed": 14,
+      "best_epoch": 11
+    }
+  }
+}

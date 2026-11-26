@@ -1,0 +1,37 @@
+# Local datasets and experiment output
+/datasets/
+/runs/
+/data/
+*.parquet
+*.csv
+!/results/model_comparison.csv
+*.npy
+*.npz
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ubj
+*.onnx
+*.log
+*.writing
+*.tmp
+*.duckdb*
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Local history and plotting cache
+.Rhistory
+.matplotlib/
