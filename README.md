@@ -1,6 +1,6 @@
 # CICIoT2023 Eight-Class Classification
 
-This repository contains the code and results for *When Accuracy Is Not Enough: Evaluating Rare-Attack Detection on CICIoT2023*, by Nisha Gautam and Abdulhamit Subasi. The study grew out of a CINF 528 course project. It compares 16 classifiers on a fixed eight-class benchmark and examines how often three of those models detect or miss Brute Force and Web Attack records.
+This repository contains the code and results for *When Accuracy Is Not Enough: Evaluating Rare-Attack Detection on CICIoT2023*, by Nisha Gautam and Abdulhamit Subasi. It compares 16 classifiers on a fixed eight-class benchmark and examines how often three of those models detect or miss Brute Force and Web Attack records.
 
 ## Dataset and evaluation
 
