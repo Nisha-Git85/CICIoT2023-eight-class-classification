@@ -1,0 +1,37 @@
+{
+  "checks": {
+    "Random_Forest": {
+      "score_argmax_mismatches": 1,
+      "mismatches_tied_at_saved_precision": 1,
+      "recomputed_confusion_matches_saved": true,
+      "records": 6764395
+    },
+    "1D-CNN": {
+      "score_argmax_mismatches": 0,
+      "mismatches_tied_at_saved_precision": 0,
+      "recomputed_confusion_matches_saved": true,
+      "records": 6764395
+    },
+    "XGBoost": {
+      "score_argmax_mismatches": 0,
+      "mismatches_tied_at_saved_precision": 0,
+      "recomputed_confusion_matches_saved": true,
+      "records": 6764395
+    }
+  },
+  "source_sha256": {
+    "C:\\Users\\neesa\\OneDrive\\Desktop\\class project_cinf528\\benchmark\\full_classification_run\\data\\test_y.npy": "fcce594f02150d0753dbee0a91c2d5a1b8d8a915ca476cf1df6ef2043830d76c",
+    "C:\\Users\\neesa\\OneDrive\\Desktop\\class project_cinf528\\benchmark\\full_classification_run\\data\\test_row_id.npy": "f399d11109a5ef618b4c01ae9bb2ad5503f111a4a7d87c42a59313f5d51d1d92",
+    "C:\\Users\\neesa\\OneDrive\\Desktop\\class project_cinf528\\benchmark\\full_classification_run\\data\\validation_y.npy": "e08dd1f695d52ca8bfc75dec7a3047ee80d2dfaf779fe4e869a25a47eac17a85",
+    "C:\\Users\\neesa\\OneDrive\\Desktop\\class project_cinf528\\benchmark\\full_classification_run\\data\\validation_row_id.npy": "6312e6a23675c81fee65a179b99f19e5a9778e0fd1120bd8ae5d33ff3c49b856",
+    "C:\\Users\\neesa\\OneDrive\\Desktop\\class project_cinf528\\benchmark\\full_classification_run\\results\\Random_Forest\\evaluation.json": "e293413dab56eac8b84b18c9994c0fead49e40d3d6ae5ee9d0174705d4ca8c1a",
+    "C:\\Users\\neesa\\OneDrive\\Desktop\\class project_cinf528\\benchmark\\full_classification_run\\results\\Random_Forest\\test_predictions.npy": "9ff83040fbea5149886112c000b545fd1c542d3cb748cd0857e3288ebe5a5587",
+    "C:\\Users\\neesa\\OneDrive\\Desktop\\class project_cinf528\\benchmark\\full_classification_run\\results\\Random_Forest\\test_scores.npy": "2ffcb96c8e5e7cf770f23b6882cf7f1f472666783ec1437ab1bbb26c8f91a3b1",
+    "C:\\Users\\neesa\\OneDrive\\Desktop\\class project_cinf528\\benchmark\\full_classification_run\\results\\1D-CNN\\evaluation.json": "f817fcf89bb8d7e58b067c3d2381f27f871c847fe8f5f1859ae2af3d049877c1",
+    "C:\\Users\\neesa\\OneDrive\\Desktop\\class project_cinf528\\benchmark\\full_classification_run\\results\\1D-CNN\\test_predictions.npy": "3c40b2e997bf81be18f564716ed045f353accb88115fa39a6a316ec1129faf60",
+    "C:\\Users\\neesa\\OneDrive\\Desktop\\class project_cinf528\\benchmark\\full_classification_run\\results\\1D-CNN\\test_scores.npy": "568bb6b8ac23dfb5c3e22783b6100c79b6c794cccf019fd5980690e984d3f712",
+    "C:\\Users\\neesa\\OneDrive\\Desktop\\class project_cinf528\\benchmark\\full_classification_run\\results\\XGBoost\\evaluation.json": "497f5eef5b923f5d1601b8e110b7e3498381c26d07a4508b974984c9c796c6ea",
+    "C:\\Users\\neesa\\OneDrive\\Desktop\\class project_cinf528\\benchmark\\full_classification_run\\results\\XGBoost\\test_predictions.npy": "aeb2c7240dbf332655ba86b00c8831c7035c9d6d7c8acefb042ae24bb1d2f1ca",
+    "C:\\Users\\neesa\\OneDrive\\Desktop\\class project_cinf528\\benchmark\\full_classification_run\\results\\XGBoost\\test_scores.npy": "5fb5371dd09392d4290f4c0f4a8f28f44d728348e6d389cb6e0ce6e3f7afcdac"
+  }
+}
